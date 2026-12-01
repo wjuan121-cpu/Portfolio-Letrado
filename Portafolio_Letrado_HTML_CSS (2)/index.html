@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151117">
+  <meta name="description" content="Fotografía, diseño, ilustración y audiovisual. Explora el portafolio de Juan Pablo Enríquez.">
+  <title>Letrado · Portafolio de Juan Pablo Enríquez</title>
+  <link rel="icon" href="imagenes/simbolo.webp" type="image/webp">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="inicio">
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="#inicio" aria-label="Letrado, inicio">
+        <img src="imagenes/simbolo.webp" alt="" width="36" height="33">
+        <span>letrado<span class="punto">.</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a class="nav-contacto" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="portada" aria-labelledby="titulo-portada">
+      <div class="contenedor portada-interior">
+        <div class="presentacion">
+          <p class="autor">Juan Pablo Enríquez</p>
+          <h1 id="titulo-portada">Letrado<span class="punto">.</span></h1>
+          <p class="oficio">Diseño multimedia<br>y producción creativa.</p>
+          <a class="boton" href="#proyectos">Explorar proyectos</a>
+        </div>
+        <img class="retrato-portada" src="imagenes/retrato-evento.jpg" alt="Letrado con gafas oscuras y camiseta blanca, con una mano extendida hacia la cámara" width="1024" height="1280" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="proyectos" class="contenedor proyectos" aria-labelledby="titulo-proyectos">
+      <h2 id="titulo-proyectos">Proyectos<span class="punto">.</span></h2>
+      <fieldset class="catalogo">
+        <legend class="solo-lectores">Filtrar los proyectos por categoría</legend>
+        <div class="filtros">
+          <label><input type="radio" name="categoria" value="todos" checked><span>Todos</span></label>
+          <label><input type="radio" name="categoria" value="audiovisual"><span>Audiovisual</span></label>
+          <label><input type="radio" name="categoria" value="fotografia"><span>Fotografía</span></label>
+          <label><input type="radio" name="categoria" value="ilustracion"><span>Ilustración</span></label>
+          <label><input type="radio" name="categoria" value="diseno"><span>Diseño</span></label>
+        </div>
+        <div class="rejilla">
+          <article class="tarjeta" data-categoria="audiovisual">
+            <a href="proyectos/piloto.html">
+              <div class="miniatura miniatura-piloto">
+                <img src="imagenes/portada-piloto.webp" alt="Fotograma con el título Piloto en letras amarillas" loading="lazy">
+              </div>
+              <span class="tipo">Audiovisual</span>
+              <h3>Piloto</h3>
+            </a>
+          </article>
+          <article class="tarjeta" data-categoria="fotografia">
+            <a href="proyectos/entre-guitarras.html">
+              <div class="miniatura miniatura-entre-guitarras">
+                <img src="imagenes/musica-guitarra.jpg" alt="Guitarrista en una habitación con afiches y discos" loading="lazy">
+              </div>
+              <span class="tipo">Fotografía</span>
+              <h3>Entre guitarras</h3>
+            </a>
+          </article>
+          <article class="tarjeta" data-categoria="diseno">
+            <a href="proyectos/stendhall-mix.html">
+              <div class="miniatura miniatura-stendhall-mix">
+                <img src="imagenes/stendhall-mix.jpg" alt="Carátula negra con letras rojas y un disco sobre un patrón en blanco y negro" loading="lazy">
+              </div>
+              <span class="tipo">Diseño</span>
+              <h3>Stendhall Mix</h3>
+            </a>
+          </article>
+          <article class="tarjeta" data-categoria="ilustracion">
+            <a href="proyectos/ilustracion-digital.html">
+              <div class="miniatura miniatura-ilustracion-digital">
+                <img src="imagenes/portada-ilustracion.webp" alt="Personaje ilustrado con un fondo de franjas de colores" loading="lazy">
+              </div>
+              <span class="tipo">Ilustración</span>
+              <h3>Personajes en proceso</h3>
+            </a>
+          </article>
+          <article class="tarjeta" data-categoria="fotografia">
+            <a href="proyectos/retratos.html">
+              <div class="miniatura miniatura-retratos">
+                <img src="imagenes/retrato-estudio.jpg" alt="Retrato de estudio de una mujer sentada ante un fondo gris" loading="lazy">
+              </div>
+              <span class="tipo">Fotografía</span>
+              <h3>Retratos y encuentros</h3>
+            </a>
+          </article>
+          <article class="tarjeta" data-categoria="diseno">
+            <a href="proyectos/arrecho.html">
+              <div class="miniatura miniatura-arrecho">
+                <img src="imagenes/portada-arrecho.webp" alt="Pieza gráfica Arrecho con un retrato y letras amarillas, azules y rojas" loading="lazy">
+              </div>
+              <span class="tipo">Diseño</span>
+              <h3>Arrecho</h3>
+            </a>
+          </article>
+        </div>
+      </fieldset>
+    </section>
+
+    <div class="perfil">
+      <div class="contenedor perfil-interior">
+        <section id="sobre-mi" aria-labelledby="titulo-perfil">
+          <h2 id="titulo-perfil">Sobre mí<span class="punto">.</span></h2>
+          <p>Soy Juan Pablo Enríquez, también conocido como Letrado. En este espacio reúno mis fotografías, ilustraciones y piezas audiovisuales. La música aparece en varios de mis trabajos, desde la portada de un disco hasta una serie de retratos entre guitarras.</p>
+        </section>
+        <section id="contacto" aria-labelledby="titulo-contacto">
+          <h2 id="titulo-contacto">Contacto<span class="punto">.</span></h2>
+          <p>Puedes escribirme por Instagram.</p>
+          <a class="enlace-contacto" href="https://www.instagram.com/letradoooooo/" target="_blank" rel="noopener noreferrer">@letradoooooo</a>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-interior">
+      <span>Letrado · Juan Pablo Enríquez</span>
+      <a href="#inicio">Volver al inicio</a>
+    </div>
+  </footer>
+</body>
+</html>
